@@ -4,11 +4,11 @@ cask "player" do
 
   url "https://github.com/artifice-industries/homebrew-stamp/releases/download/v1.4.0-156/StampPlayer-1.4.0.dmg"
   name "Stamp Player"
-  desc "View and inspect Stamp recordings"
+  desc "Watch Stamp captures back, note by note"
   homepage "https://stamp.xyz/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: ">= :tahoe"
 
   app "Stamp Player.app"
 
