@@ -1,8 +1,8 @@
 cask "stamp" do
-  version "1.4.1,157"
-  sha256 "bf262133ebe681903e75b9a7b9c8b9dc22d767bcfd1fbbcbdc1af5ae7a6eb65e"
+  version "1.4.2,158"
+  sha256 "ad4d1b48110c2d97f9f0bbb45aeba576d096f7acc86261f25804c26d83705559"
 
-  url "https://github.com/artifice-industries/homebrew-stamp/releases/download/stamp-v1.4.1-157/Stamp-1.4.1.dmg"
+  url "https://github.com/artifice-industries/homebrew-stamp/releases/download/stamp-v1.4.2-158/Stamp-1.4.2.dmg"
   name "Stamp"
   desc "Capture video with show control events and notes"
   homepage "https://stamp.xyz/organisations/"
