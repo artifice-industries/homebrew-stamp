@@ -1,8 +1,8 @@
 cask "player" do
-  version "1.4.1,157"
-  sha256 "b5320f53313b4c0cf18b3a0b5529028bb1130f1ec7b1d1f650cdf851076b46d2"
+  version "1.4.2,158"
+  sha256 "6c81de08bd5cccd72c632e7effeb71e44bc4cdb0e7572c497465a53239dd7cae"
 
-  url "https://github.com/artifice-industries/homebrew-stamp/releases/download/v1.4.1-157/StampPlayer-1.4.1.dmg"
+  url "https://github.com/artifice-industries/homebrew-stamp/releases/download/v1.4.2-158/StampPlayer-1.4.2.dmg"
   name "Stamp Player"
   desc "Watch Stamp captures back, note by note"
   homepage "https://stamp.xyz/"
